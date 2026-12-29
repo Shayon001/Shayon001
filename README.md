@@ -35,7 +35,7 @@ I build deep learning models for medical images and check whether they still wor
 
 ## Technical skills
 
-| | |
+| Area | What I use |
 | :-- | :-- |
 | **Languages** | Python, JavaScript, TypeScript, HTML, CSS |
 | **Deep learning** | CNNs, transformers, U-Net, DeepLabV3+, SegFormer, EfficientNet, few-shot learning |
