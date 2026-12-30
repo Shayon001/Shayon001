@@ -5,7 +5,7 @@
   </picture>
 </a>
 
-I build deep learning models for medical images and check whether they still work on images from a different source.
+I use deep learning models for medical images and check whether they still work on images from a different source.
 
 **[Website](https://shayon001.github.io)** &nbsp;&nbsp; **[LinkedIn](https://www.linkedin.com/in/shayondip98/)** &nbsp;&nbsp; **[Email](mailto:shayondip28@gmail.com)**
 
